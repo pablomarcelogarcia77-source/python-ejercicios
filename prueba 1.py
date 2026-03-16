@@ -1,0 +1,8 @@
+numero1 = input("Escribe un número: ")
+numero2 = input("Escribe otro número: ")
+suma = int(numero1) + int(numero2)
+print("La suma es: " + str(suma))
+numero1 = input("Escribe un número: ")
+numero2 = input("Escribe otro número: ")
+resta = int(numero1) - int(numero2)
+print("La resta es: ", resta)

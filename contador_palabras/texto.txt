@@ -1,0 +1,7 @@
+Este es un archivo de ejemplo para probar el contador de palabras.
+Tiene varias líneas y muchas palabras diferentes.
+Python es un lenguaje de programación muy útil.
+¡Aprender a programar es divertido!
+Palabras agudas: café, mamá, papá, corazón, razón.
+Palabras esdrujulas: médico, esdrújula, música, cómico, rápido.
+Palabras con muchas vocales: aeronáutica, euforia, educación.
